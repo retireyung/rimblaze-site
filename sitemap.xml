@@ -2,8 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rimblaze.com/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://rimblaze.com/players/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimblaze.com/nights/</loc><lastmod>2026-12-06</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimblaze.com/nights/2026-12-06/</loc><lastmod>2026-12-06</lastmod><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rimblaze.com/nights/</loc><lastmod>2026-12-07</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rimblaze.com/nights/2026-12-07/</loc><lastmod>2026-12-07</lastmod><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rimblaze.com/nights/2026-12-06/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-05/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-04/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-03/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -480,7 +481,6 @@
   <url><loc>https://rimblaze.com/players/jaron-pierre-jr-1643555/</loc><lastmod>2026-11-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/scotty-pippen-jr-1630590/</loc><lastmod>2026-10-29</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/daeqwon-plowden-1631342/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/mason-plumlee-203486/</loc><lastmod>2026-11-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/brandin-podziemski-1641764/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jakob-poeltl-1627751/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jordan-poole-1629673/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -940,6 +940,7 @@
   <url><loc>https://rimblaze.com/players/joe-graboski-76838/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/players/nene-2403/</loc><lastmod>2019-04-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/players/enes-freedom-202683/</loc><lastmod>2022-02-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rimblaze.com/players/mason-plumlee-203486/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/players/christian-laettner-363/</loc><lastmod>2005-04-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/players/thomas-sanders-78060/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/players/udonis-haslem-2617/</loc><lastmod>2023-04-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
