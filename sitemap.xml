@@ -2,8 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rimblaze.com/</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://rimblaze.com/players/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimblaze.com/nights/</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimblaze.com/nights/2026-12-18/</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rimblaze.com/nights/</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rimblaze.com/nights/2026-12-19/</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rimblaze.com/nights/2026-12-18/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-17/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-16/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://rimblaze.com/nights/2026-12-15/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -132,7 +133,7 @@
   <url><loc>https://rimblaze.com/players/jaden-akins-1643022/</loc><lastmod>2026-10-27</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/santi-aldama-1630583/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/nickeil-alexander-walker-1629638/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/grayson-allen-1628960/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/grayson-allen-1628960/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jarrett-allen-1628386/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jose-alvarado-1630631/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/nate-ament-1643417/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -141,7 +142,7 @@
   <url><loc>https://rimblaze.com/players/giannis-antetokounmpo-203507/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/og-anunoby-1628384/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/zack-austin-1643113/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/deni-avdija-1630166/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/deni-avdija-1630166/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/tobe-awaka-1643591/</loc><lastmod>2026-11-02</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/deandre-ayton-1629028/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/marvin-bagley-iii-1628963/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -192,7 +193,7 @@
   <url><loc>https://rimblaze.com/players/matas-buzelis-1641824/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jamal-cain-1631288/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/kentavious-caldwell-pope-203484/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/toumani-camara-1641739/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/toumani-camara-1641739/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/clint-capela-203991/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/dylan-cardwell-1642928/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/branden-carlson-1642382/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -217,7 +218,7 @@
   <url><loc>https://rimblaze.com/players/nic-claxton-1629651/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/walter-clayton-jr-1642383/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/nique-clifford-1642363/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/donovan-clingan-1642270/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/donovan-clingan-1642270/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/noah-clowney-1641730/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/isaiah-collier-1642268/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/john-collins-1628381/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -239,7 +240,7 @@
   <url><loc>https://rimblaze.com/players/rayj-dennis-1642484/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/donte-divincenzo-1628978/</loc><lastmod>2026-04-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/malik-dia-1643738/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/moussa-diabate-1631217/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/moussa-diabate-1631217/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/alpha-diallo-1643813/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/mohamed-diawara-1642885/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/gradey-dick-1641711/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -378,7 +379,7 @@
   <url><loc>https://rimblaze.com/players/arthur-kaluma-1641751/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/alex-karaban-1642284/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/luke-kennard-1628379/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/jayson-kent-1643257/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/jayson-kent-1643257/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/walker-kessler-1631117/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/corey-kispert-1630557/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/dalton-knecht-1642261/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -434,7 +435,7 @@
   <url><loc>https://rimblaze.com/players/sam-merrill-1630241/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/khris-middleton-203114/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/baba-miller-1642394/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/brandon-miller-1641706/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/brandon-miller-1641706/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jordan-miller-1641757/</loc><lastmod>2026-04-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/leonard-miller-1631159/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/josh-minott-1631169/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -448,7 +449,7 @@
   <url><loc>https://rimblaze.com/players/malik-monk-1628370/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/moses-moody-1630541/</loc><lastmod>2026-03-23</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/alex-morales-1631457/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/ja-morant-1629630/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/ja-morant-1629630/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/trey-murphy-iii-1630530/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/dejounte-murray-1627749/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jamal-murray-1627750/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -519,7 +520,7 @@
   <url><loc>https://rimblaze.com/players/paul-reed-1630194/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/tarris-reed-jr-1643542/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/julian-reese-1642882/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/naz-reid-1629675/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/naz-reid-1629675/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/will-richard-1642954/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/nick-richards-1630208/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jase-richardson-1642859/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -539,7 +540,7 @@
   <url><loc>https://rimblaze.com/players/marcus-sasser-1631204/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/richie-saunders-1643563/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/baylor-scheierman-1631248/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/dennis-schroder-203471/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/dennis-schroder-203471/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jaylin-sellers-1643637/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/alperen-sengun-1630578/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/brice-sensabaugh-1641729/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -621,7 +622,7 @@
   <url><loc>https://rimblaze.com/players/peyton-watson-1631212/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/jaylen-wells-1642377/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/victor-wembanyama-1641705/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimblaze.com/players/coby-white-1629632/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimblaze.com/players/coby-white-1629632/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/derrick-white-1628401/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/cam-whitmore-1641715/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimblaze.com/players/aaron-wiggins-1630598/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
